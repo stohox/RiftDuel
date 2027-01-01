@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#090c17">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>裂界对决 · 横屏触控版</title>
+<style>
+* {box-sizing:border-box;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html,body {background:#090c17;color:#fafafa;width:100%;height:100%;margin:0;overflow:hidden;overscroll-behavior:none;touch-action:none;font-family:system-ui,sans-serif}
+body {display:grid;place-items:center}
+#game {width:min(calc(100vw - env(safe-area-inset-left) - env(safe-area-inset-right)),calc((100dvh - env(safe-area-inset-bottom)) * 16 / 9));aspect-ratio:16/9;max-width:100%;max-height:100%}
+canvas {display:block;width:100%!important;height:100%!important;outline:none}
+section {position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:radial-gradient(ellipse at 55% 30%,#202644,#090c17 70%);padding:1rem}
+h1 {font-size:clamp(32px,6vw,64px);font-weight:900;font-style:italic;margin:0;color:#f5f5ff;text-shadow:3px 3px #ed2959}
+h1 span {font-size:.6em;letter-spacing:.1em;text-shadow:none;color:#ffe244}
+p {font-size:18px;margin:1rem auto;color:#d3d9e5;max-width:32em}
+progress {margin:1rem auto;width:min(440px,72vw);accent-color:#ffe244;height:14px}
+#rotate,[hidden] {display:none}
+@media (orientation:portrait){ #rotate {display:grid} }
+</style>
+$GODOT_HEAD_INCLUDE
+</head>
+<body>
+<main id="game"><canvas id="canvas" width="1440" height="810" tabindex="0"></canvas></main>
+<section id="status"><h1>裂界对决 <span>RIFT DUEL</span></h1>
+<progress id="load" max="100"></progress><p id="message">载入角色与场景…</p></section>
+<section id="rotate"><h1>裂界对决</h1><p>请将手机横过来，关闭竖屏锁定</p></section>
+<script src="$GODOT_URL"></script>
+<script>
+const cfg = $GODOT_CONFIG;
+const canvas = document.querySelector('canvas');
+const loading = document.getElementById('status');
+const bar = document.getElementById('load');
+const hint = document.getElementById('message');
+const portrait = matchMedia('(orientation:portrait)');
+function turn() {
+  if (portrait.matches) {canvas.blur()} else {canvas.focus()}
+}
+portrait.addEventListener('change',turn);
+document.addEventListener('contextmenu',event=>event.preventDefault());
+function problem(err) {
+  console.error(err);
+  bar.hidden=true;
+  hint.textContent='载入失败。请通过局域网地址打开，确认浏览器支持 WebGL 2，刷新后再试。';
+}
+if (Engine.getMissingFeatures({threads:false}).length) {
+  problem('WebAssembly or WebGL 2 unavailable');
+} else {
+  const engine = new Engine(cfg);
+  engine.startGame({canvas, onProgress:(n,total)=>{
+    if (total>0) {
+      const percent=Math.floor(100*n/total);
+      bar.value=percent;
+      hint.textContent=percent>=100?'正在进入选角…':'正在载入游戏  '+percent+'%';
+    }
+  }}).then(()=>{loading.hidden=true;turn()},problem);
+}
+</script>
+</body>
+</html>

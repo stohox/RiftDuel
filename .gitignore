@@ -1,0 +1,8 @@
+.godot/
+.work/
+dist/*
+!dist/.gdignore
+docs/*.png
+voice_pack/refs/*
+*.tmp
+*.log

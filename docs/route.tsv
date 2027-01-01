@@ -1,0 +1,499 @@
+tick	source	action
+0	menu	1P VEGETA
+0	menu	2P GOKU
+50	input	T down
+50	input	T up
+56	input	U down
+56	input	U up
+56	VEGETA	charge
+65	VEGETA	release
+79	VEGETA	hit
+108	GOKU	dust
+122	input	I down
+122	input	I up
+122	VEGETA	cut
+178	VEGETA	blast
+185	VEGETA	hit
+194	VEGETA	hit
+203	VEGETA	hit
+212	VEGETA	hit
+221	VEGETA	hit
+230	VEGETA	hit
+241	VEGETA	impact
+241	VEGETA	hit
+279	GOKU	dust
+280	input	Escape down
+280	input	Escape up
+280	input	Backspace down
+280	input	Backspace up
+280	menu	1P GOHAN
+280	menu	2P VEGETA
+280	input	T down
+280	input	T up
+286	input	U down
+286	input	U up
+286	GOHAN	charge
+295	GOHAN	release
+304	GOHAN	hit
+326	VEGETA	dust
+352	input	I down
+352	input	I up
+352	GOHAN	cut
+408	GOHAN	blast
+412	GOHAN	hit
+423	GOHAN	hit
+434	GOHAN	hit
+445	GOHAN	hit
+456	GOHAN	hit
+468	GOHAN	impact
+468	GOHAN	hit
+506	VEGETA	dust
+510	input	Escape down
+510	input	Escape up
+510	input	Backspace down
+510	input	Backspace up
+510	menu	1P TRUNKS
+510	menu	2P GOHAN
+510	input	T down
+510	input	T up
+516	input	U down
+516	input	U up
+516	TRUNKS	charge
+525	TRUNKS	release
+537	TRUNKS	hit
+567	GOHAN	dust
+582	input	I down
+582	input	I up
+582	TRUNKS	cut
+638	TRUNKS	blast
+648	TRUNKS	rift
+648	TRUNKS	hit
+655	TRUNKS	rift
+655	TRUNKS	hit
+662	TRUNKS	rift
+662	TRUNKS	hit
+669	TRUNKS	rift
+669	TRUNKS	hit
+676	TRUNKS	rift
+676	TRUNKS	hit
+683	TRUNKS	rift
+683	TRUNKS	hit
+690	TRUNKS	rift
+690	TRUNKS	hit
+704	TRUNKS	rift
+704	TRUNKS	impact
+704	TRUNKS	hit
+740	input	Escape down
+740	input	Escape up
+740	input	Backspace down
+740	input	Backspace up
+740	menu	1P SHENRON
+740	menu	2P TRUNKS
+740	input	T down
+740	input	T up
+746	input	U down
+746	input	U up
+746	SHENRON	charge
+755	SHENRON	release
+762	SHENRON	pillar
+762	SHENRON	hit
+773	SHENRON	pillar
+773	SHENRON	hit
+784	SHENRON	pillar
+784	SHENRON	hit
+812	input	I down
+812	input	I up
+812	SHENRON	cut
+812	TRUNKS	dust
+868	SHENRON	blast
+884	SHENRON	wish
+884	SHENRON	pillar
+884	SHENRON	hit
+901	SHENRON	pillar
+901	SHENRON	hit
+919	SHENRON	pillar
+919	SHENRON	impact
+919	SHENRON	hit
+957	TRUNKS	dust
+970	input	Escape down
+970	input	Escape up
+970	input	Backspace down
+970	input	Backspace up
+970	menu	1P KAKASHI
+970	menu	2P SASUKE
+970	input	V down
+970	input	V up
+1020	input	T down
+1020	input	T up
+1026	input	U down
+1026	input	U up
+1026	KAKASHI	charge
+1035	KAKASHI	release
+1044	KAKASHI	hit
+1051	KAKASHI	hit
+1079	SASUKE	dust
+1092	input	I down
+1092	input	I up
+1092	KAKASHI	cut
+1148	KAKASHI	blast
+1155	KAKASHI	hit
+1165	KAKASHI	hit
+1175	KAKASHI	hit
+1185	KAKASHI	hit
+1195	KAKASHI	hit
+1208	KAKASHI	impact
+1208	KAKASHI	hit
+1246	SASUKE	dust
+1250	input	Escape down
+1250	input	Escape up
+1250	input	Backspace down
+1250	input	Backspace up
+1250	menu	1P SAKURA
+1250	menu	2P KAKASHI
+1250	input	T down
+1250	input	T up
+1256	input	U down
+1256	input	U up
+1256	SAKURA	charge
+1265	SAKURA	release
+1278	SAKURA	quake
+1278	SAKURA	hit
+1306	KAKASHI	dust
+1322	input	I down
+1322	input	I up
+1322	SAKURA	cut
+1378	SAKURA	blast
+1391	SAKURA	quake
+1391	SAKURA	hit
+1409	SAKURA	quake
+1409	SAKURA	hit
+1429	SAKURA	quake
+1429	SAKURA	impact
+1429	SAKURA	hit
+1467	KAKASHI	dust
+1480	input	Escape down
+1480	input	Escape up
+1480	input	Backspace down
+1480	input	Backspace up
+1480	menu	1P KURAMA
+1480	menu	2P NARUTO
+1480	input	T down
+1480	input	T up
+1486	input	U down
+1486	input	U up
+1486	KURAMA	charge
+1495	KURAMA	release
+1500	KURAMA	hit
+1510	KURAMA	hit
+1520	KURAMA	hit
+1548	NARUTO	dust
+1552	input	I down
+1552	input	I up
+1552	KURAMA	cut
+1608	KURAMA	blast
+1628	KURAMA	quake
+1628	KURAMA	hit
+1636	KURAMA	quake
+1636	KURAMA	hit
+1644	KURAMA	quake
+1644	KURAMA	hit
+1652	KURAMA	quake
+1652	KURAMA	hit
+1660	KURAMA	quake
+1660	KURAMA	hit
+1668	KURAMA	quake
+1668	KURAMA	impact
+1668	KURAMA	hit
+1706	NARUTO	dust
+1710	input	Escape down
+1710	input	Escape up
+1710	input	Backspace down
+1710	input	Backspace up
+1710	menu	1P MIKASA
+1710	menu	2P TITAN
+1710	input	V down
+1710	input	V up
+1760	input	T down
+1760	input	T up
+1766	input	U down
+1766	input	U up
+1766	MIKASA	charge
+1775	MIKASA	release
+1783	MIKASA	rift
+1783	MIKASA	hit
+1793	MIKASA	rift
+1793	MIKASA	hit
+1821	TITAN	dust
+1832	input	I down
+1832	input	I up
+1832	MIKASA	cut
+1888	MIKASA	blast
+1898	MIKASA	hit
+1908	MIKASA	hit
+1918	MIKASA	hit
+1928	MIKASA	hit
+1938	MIKASA	hit
+1948	MIKASA	impact
+1948	MIKASA	hit
+1986	TITAN	dust
+1990	input	Escape down
+1990	input	Escape up
+1990	input	Backspace down
+1990	input	Backspace up
+1990	menu	1P LEVI
+1990	menu	2P TITAN
+1990	input	T down
+1990	input	T up
+1996	input	U down
+1996	input	U up
+1996	LEVI	charge
+2005	LEVI	release
+2010	LEVI	rift
+2010	LEVI	hit
+2019	LEVI	rift
+2019	LEVI	hit
+2028	LEVI	rift
+2028	LEVI	hit
+2056	TITAN	dust
+2062	input	I down
+2062	input	I up
+2062	LEVI	cut
+2118	LEVI	blast
+2124	LEVI	rift
+2124	LEVI	hit
+2131	LEVI	rift
+2131	LEVI	hit
+2138	LEVI	rift
+2138	LEVI	hit
+2145	LEVI	rift
+2145	LEVI	hit
+2152	LEVI	rift
+2152	LEVI	hit
+2159	LEVI	rift
+2159	LEVI	hit
+2166	LEVI	rift
+2166	LEVI	hit
+2173	LEVI	rift
+2173	LEVI	hit
+2180	LEVI	rift
+2180	LEVI	hit
+2190	LEVI	rift
+2190	LEVI	impact
+2190	LEVI	hit
+2220	input	Escape down
+2220	input	Escape up
+2220	input	Backspace down
+2220	input	Backspace up
+2220	menu	1P ARMIN
+2220	menu	2P EREN
+2220	input	T down
+2220	input	T up
+2226	input	U down
+2226	input	U up
+2226	ARMIN	charge
+2235	ARMIN	release
+2246	ARMIN	quake
+2246	ARMIN	hit
+2257	ARMIN	quake
+2257	ARMIN	hit
+2268	ARMIN	quake
+2268	ARMIN	hit
+2292	input	I down
+2292	input	I up
+2292	ARMIN	cut
+2341	EREN	dust
+2348	ARMIN	blast
+2361	ARMIN	quake
+2361	ARMIN	hit
+2376	ARMIN	quake
+2376	ARMIN	hit
+2399	ARMIN	quake
+2399	ARMIN	impact
+2399	ARMIN	hit
+2437	EREN	dust
+2450	input	Escape down
+2450	input	Escape up
+2450	input	Backspace down
+2450	input	Backspace up
+2450	menu	1P TITAN
+2450	menu	2P LEVI
+2450	input	T down
+2450	input	T up
+2456	input	U down
+2456	input	U up
+2456	TITAN	charge
+2465	TITAN	release
+2480	TITAN	quake
+2480	TITAN	hit
+2508	LEVI	dust
+2522	input	I down
+2522	input	I up
+2522	TITAN	cut
+2578	TITAN	blast
+2590	TITAN	quake
+2590	TITAN	hit
+2608	TITAN	quake
+2608	TITAN	hit
+2629	TITAN	quake
+2629	TITAN	impact
+2629	TITAN	hit
+2667	LEVI	dust
+2680	input	Escape down
+2680	input	Escape up
+2680	input	Backspace down
+2680	input	Backspace up
+2680	menu	1P WAVER
+2680	menu	2P ARCHER
+2680	input	V down
+2680	input	V up
+2730	input	T down
+2730	input	T up
+2736	input	U down
+2736	input	U up
+2736	WAVER	charge
+2745	WAVER	release
+2753	WAVER	pillar
+2753	WAVER	hit
+2767	WAVER	pillar
+2767	WAVER	hit
+2795	ARCHER	dust
+2802	input	I down
+2802	input	I up
+2802	WAVER	cut
+2858	WAVER	blast
+2865	WAVER	pillar
+2865	WAVER	hit
+2885	WAVER	pillar
+2885	WAVER	hit
+2909	WAVER	pillar
+2909	WAVER	impact
+2909	WAVER	hit
+2947	ARCHER	dust
+2960	input	Escape down
+2960	input	Escape up
+2960	input	Backspace down
+2960	input	Backspace up
+2960	menu	1P KIRITSUGU
+2960	menu	2P KIREI
+2960	input	T down
+2960	input	T up
+2966	input	U down
+2966	input	U up
+2966	KIRITSUGU	charge
+2975	KIRITSUGU	release
+2978	KIRITSUGU	gun
+2978	KIRITSUGU	hit
+2986	KIRITSUGU	gun
+2986	KIRITSUGU	hit
+2995	KIRITSUGU	gun
+2995	KIRITSUGU	hit
+3023	KIREI	dust
+3032	input	I down
+3032	input	I up
+3032	KIRITSUGU	cut
+3088	KIRITSUGU	blast
+3110	KIRITSUGU	gun
+3110	KIRITSUGU	hit
+3136	KIRITSUGU	gun
+3136	KIRITSUGU	impact
+3136	KIRITSUGU	hit
+3174	KIREI	dust
+3190	input	Escape down
+3190	input	Escape up
+3190	input	Backspace down
+3190	input	Backspace up
+3190	menu	1P IRISVIEL
+3190	menu	2P KIREI
+3190	input	T down
+3190	input	T up
+3196	input	U down
+3196	input	U up
+3196	IRISVIEL	charge
+3205	IRISVIEL	release
+3218	IRISVIEL	hit
+3237	KIREI	dust
+3262	input	I down
+3262	input	I up
+3262	IRISVIEL	cut
+3318	IRISVIEL	blast
+3324	IRISVIEL	hit
+3334	IRISVIEL	hit
+3344	IRISVIEL	hit
+3354	IRISVIEL	hit
+3364	IRISVIEL	hit
+3378	IRISVIEL	impact
+3378	IRISVIEL	hit
+3416	KIREI	dust
+3420	input	Escape down
+3420	input	Escape up
+3420	input	Backspace down
+3420	input	Backspace up
+3420	menu	1P KIREI
+3420	menu	2P KIRITSUGU
+3420	input	T down
+3420	input	T up
+3426	input	U down
+3426	input	U up
+3426	KIREI	charge
+3435	KIREI	release
+3440	KIREI	rift
+3440	KIREI	hit
+3448	KIREI	rift
+3448	KIREI	hit
+3456	KIREI	rift
+3456	KIREI	hit
+3484	KIRITSUGU	dust
+3492	input	I down
+3492	input	I up
+3492	KIREI	cut
+3548	KIREI	blast
+3557	KIREI	rift
+3557	KIREI	hit
+3564	KIREI	rift
+3564	KIREI	hit
+3571	KIREI	rift
+3571	KIREI	hit
+3578	KIREI	rift
+3578	KIREI	hit
+3585	KIREI	rift
+3585	KIREI	hit
+3592	KIREI	rift
+3592	KIREI	hit
+3599	KIREI	rift
+3599	KIREI	hit
+3614	KIREI	rift
+3614	KIREI	impact
+3614	KIREI	hit
+3650	input	Escape down
+3650	input	Escape up
+3650	input	Backspace down
+3650	input	Backspace up
+3650	menu	1P RIDER
+3650	menu	2P ARCHER
+3700	input	T down
+3700	input	T up
+3706	input	U down
+3706	input	U up
+3706	RIDER	charge
+3715	RIDER	release
+3724	RIDER	hit
+3733	RIDER	hit
+3742	RIDER	hit
+3770	ARCHER	dust
+3772	input	I down
+3772	input	I up
+3772	RIDER	cut
+3828	RIDER	blast
+3836	RIDER	hit
+3843	RIDER	hit
+3855	RIDER	hit
+3862	RIDER	hit
+3874	RIDER	hit
+3881	RIDER	hit
+3891	RIDER	impact
+3891	RIDER	hit
+3929	ARCHER	dust
+3930	input	Escape down
+3930	input	Escape up
+3930	input	Backspace down
+3930	input	Backspace up
